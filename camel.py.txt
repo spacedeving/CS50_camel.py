@@ -1,0 +1,20 @@
+camel.py
+
+def convert_camel_case(text):
+    result = []
+    for char in text:
+        if char.isupper():
+            result.append('_')
+            result.append(char.lower())
+        else:
+            result.append(char)
+    return"".join(result)
+
+
+user_text = input("CamelCase: ")
+converted_camel_case = convert_camel_case(user_text)
+print(converted_camel_case)
+
+
+
+
